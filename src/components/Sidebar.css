@@ -1,0 +1,81 @@
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: var(--sidebar-width);
+  height: 100vh;
+  border-right: 1px solid var(--border-color);
+  padding: 20px 12px;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--card-bg);
+  z-index: 100;
+}
+
+.sidebar-logo {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  margin-bottom: 24px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.sidebar-logo:hover {
+  opacity: 0.8;
+}
+
+.logo-text {
+  font-size: 24px;
+  font-family: 'Pacifico', cursive; /* Ideal font for Instagram logo */
+  margin-left: 10px;
+  font-weight: 600;
+  font-style: italic; /* Pseudo-instagram feel if Pacifico is not loaded */
+}
+
+.sidebar-nav {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+  color: var(--text-color);
+  text-decoration: none;
+}
+
+.nav-item span {
+  margin-left: 16px;
+  font-size: 16px;
+}
+
+.nav-item:hover {
+  background-color: var(--hover-bg);
+}
+
+.nav-item:active {
+  transform: scale(0.95);
+  opacity: 0.7;
+}
+
+.nav-item.active {
+  font-weight: bold;
+}
+
+.nav-item.active svg {
+  stroke-width: 2.5;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}

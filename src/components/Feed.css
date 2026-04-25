@@ -1,0 +1,111 @@
+.feed-container {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  width: 100%;
+  max-width: 1000px;
+  padding: 20px;
+}
+
+.feed-content {
+  max-width: 470px;
+  width: 100%;
+}
+
+.posts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Suggestions Panel - Desktop Only */
+.suggestions-panel {
+  width: 320px;
+  display: none; /* Hidden on mobile */
+  flex-direction: column;
+  padding-top: 20px;
+}
+
+@media (min-width: 1000px) {
+  .suggestions-panel {
+    display: flex;
+  }
+}
+
+.user-profile-mini {
+  display: flex;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.mini-pic {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 12px;
+}
+
+.user-details {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.username {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.fullname {
+  color: var(--secondary-text);
+  font-size: 14px;
+}
+
+.switch-btn, .follow-btn {
+  color: var(--primary-color);
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.switch-btn:hover, .follow-btn:hover {
+  color: #00376b;
+}
+
+.suggestions-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.suggestions-header span {
+  color: var(--secondary-text);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.see-all-btn {
+  color: var(--text-color);
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.see-all-btn:hover {
+  color: var(--secondary-text);
+}
+
+.suggestion-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.suggestion-item .mini-pic {
+  width: 32px;
+  height: 32px;
+}
+
+.suggestion-item .fullname {
+  font-size: 12px;
+}
